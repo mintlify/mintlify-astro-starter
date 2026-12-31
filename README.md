@@ -8,7 +8,7 @@ For a detailed walkthrough, see the [Create a custom frontend](https://www.mintl
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org) v20.17.0 or later (LTS recommended)
+- A supported [Node.js](https://nodejs.org) [LTS release](https://nodejs.org/en/about/previous-releases), such as Node.js 24
 - A [Mintlify account](https://dashboard.mintlify.com)
 - A [GitHub account](https://github.com)
 
